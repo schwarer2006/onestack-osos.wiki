@@ -1,4 +1,4 @@
-Welcome to the onestack-osos wiki!
+![OSOS Logo](https://github.com/schwarer2006/onestack-osos/blob/main/assets/osos-logo.png)Welcome to the onestack-osos wiki!
 
 <html>
 <body>
