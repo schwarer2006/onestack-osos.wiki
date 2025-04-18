@@ -2,7 +2,6 @@ Welcome to the onestack-osos wiki!
 
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><p>Na klar! Hier ist ein sauber strukturierter <strong>GitHub Wiki-Eintrag</strong> für dein Projekt <code inline="">onestack-osos</code> – ready to paste 🚀</p>
 <hr>
 <h1>📚 OSOS – OneStack Object Store (Projektvision)</h1>
 <p>Willkommen im offiziellen Wiki von <strong>OSOS – dem OneStack Object Store</strong>.<br>
@@ -177,6 +176,6 @@ Egal ob du YAML liebst, Storage liebst oder OneStack – bei OSOS ist Platz für
 Entwickelt mit ❤️ für Open Data, Fairness &amp; Entwicklerfreundlichkeit.</p>
 </blockquote>
 <hr>
-<p>Wenn du möchtest, kann ich direkt den passenden <code inline="">README.md</code>-Entwurf erstellen – soll ich?</p></body></html><!--EndFragment-->
+<p></p></body></html><!--EndFragment-->
 </body>
 </html>
